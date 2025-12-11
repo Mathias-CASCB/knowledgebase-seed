@@ -1,0 +1,16 @@
+# Temporary files
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local notes (if you want to keep some files local)
+# local-notes/
